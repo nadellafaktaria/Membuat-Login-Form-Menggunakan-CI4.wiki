@@ -176,56 +176,54 @@ Langkah-langkah sebagai berikut :
 
     <img width="255" alt="38" src="https://user-images.githubusercontent.com/62317603/87199973-ce442480-c325-11ea-879b-c13d6107c11a.PNG">
 
-38. Kemudian lanjut kedalam proses logika pengecekan data didalam row. Jika data dalam row == 1 atau ditemukan maka akan lanjut ke dalam proses seleksi 
-    password, dan jika data dalam row != 1 atau data tidak ditemukan maka akan ada alert/pemberitahuan bahwa email yang diinputkan salah atau tidak 
-    terdaftar. Codenya { if ( $row === 1 ) {} else { //alert username salah echo"<script> alert('Email salah atau Email tidak terdaftar')</script>"; }} 
-    ,seperti contoh berikut ini :
-
+38. Setelah itu lanjut kedalam proses logika pengecekan data didalam row. Jika data dalam row == 1 atau ditemukan maka akan lanjut ke dalam proses 
+    seleksi password, dan jika data dalam row != 1 atau data tidak ditemukan maka akan ada alert/pemberitahuan bahwa email yang diinputkan salah atau 
+    tidak terdaftar. Codenya { if ( $row === 1 ) {} else { //alert username salah echo"<script> alert('Email salah atau Email tidak terdaftar'
+    </script>"; }} ,seperti berikut  :
     <img width="553" alt="39" src="https://user-images.githubusercontent.com/62317603/87200099-106d6600-c326-11ea-9dc8-04756e1a1187.PNG">
 
-39. Kemudian buat code untuk prosedur seleksi password, dengan fungsi { $fetch_password = mysqli_fetch_assoc($cek_email); } ,fungsi fetch ini untuk 
-    mengambil password dari database. Untuk contohnya kurang lebih seperti berikut ini :
-
+39. Selanjutnya buat code untuk prosedur seleksi password, dengan fungsi { $fetch_password = mysqli_fetch_assoc($cek_email); } ,fungsi fetch ini untuk 
+    mengambil password dari database. Untuk contohnya kurang lebih seperti berikut:
     <img width="331" alt="40" src="https://user-images.githubusercontent.com/62317603/87200464-ccc72c00-c326-11ea-8f5b-9783e24c8632.PNG">
 
-40. Kemudian lanjut ke perintah untuk mengecek password yang diinput itu sama atau tidak dengan password yang ada didalam database. Dengan code { 
-    $cek_password = $fetch_password['password']; } ,seperti contoh berikut ini :
+40. Berikutnya lanjut ke perintah untuk mengecek password yang diinput itu sama atau tidak dengan password yang ada didalam database. Dengan code { 
+    $cek_password = $fetch_password['password']; } ,seperti berikut :
 
     <img width="307" alt="41" src="https://user-images.githubusercontent.com/62317603/87200541-f7b18000-c326-11ea-93be-cc77ace0e4c8.PNG">
 
 41. Lanjut kelogika pengecekan password yang diinput dengan yang ada didatabase,dengan code { if ( $cek_password <> $password ) {echo" 
     <script>alert('Kata Sandi Salah')</script>";} else {echo"<script>document,location.href='maxim.php'</script>";} }, disini jika $cek_password <> 
     $password maka akan otomatis menampilkan alert/pemberitahuan bahwa Kata Sandi Salah. Sedangakan jika katasandi benar maka akan secara otomatis 
-    berpindah ke laman file open.php. Contohnya seperti berikut ini :
+    berpindah ke laman file open.php. Seperti berikut ini :
 
     <img width="362" alt="42" src="https://user-images.githubusercontent.com/62317603/87200660-3a735800-c327-11ea-9228-7db77bc44337.PNG">
 
 42. Jika sudah menyelesaikan logika koneksi kedalam database. Sekarang kita lihat dahulu isi dalam tabel user yang ada di database kita. Dengan query { 
-    SELECT * FROM 'user'; } ,jika query tersebut dieksekusi maka akan tampil seluruh data yang ada di tabel user. Contohnya seperti berikut ini :
+    SELECT * FROM 'user'; } ,jika query tersebut dieksekusi maka akan tampil seluruh data yang ada di tabel user. Seperti berikut  :
    
     <img width="947" alt="43" src="https://user-images.githubusercontent.com/62317603/87200740-62fb5200-c327-11ea-947a-db3ac4dde734.PNG">
 
 43. Bukalah localhost:8080 Jika kita langsung klik tombol login tanpa mengisi data email dan kata sandi. Maka akan muncul peringatan untuk wajib 
-    mengisi email dan kata sandi, seperti contoh berikut ini :
+    mengisi email dan kata sandi, seperti berikut :
 
     <img width="398" alt="44" src="https://user-images.githubusercontent.com/62317603/87200847-a48bfd00-c327-11ea-838e-f4fa11f40418.PNG">
 
-44. Sekarang kita mencoba mengisi data dengan kata sandi yang salah. Disini kita menggunakan email = nadellafaktaria@gmail.com dan menggunakan 
+44. Lalu coba isi data dengan kata sandi yang salah. Disini kita menggunakan email = nadellafaktaria@gmail.com dan menggunakan 
     katasandi = 12346. Contohnya seperti berikut ini :
     
     <img width="517" alt="45" src="https://user-images.githubusercontent.com/62317603/87200983-e5841180-c327-11ea-8f3d-a1e094b4b3dc.PNG">
 
-45. Muncul alert yang berisi “localhost:8080 says Kata sandi salah”, seperti contoh berikut ini :
+45. Muncul alert yang berisi “localhost:8080 says Kata sandi salah”, seperti berikut :
 
     <img width="957" alt="52" src="https://user-images.githubusercontent.com/62317603/87201039-00568600-c328-11ea-8be0-99543063df65.PNG">
 
-46. Sekarang kita coba untuk login tapi email yang kita inputkan itu tidak terdaftar dalam database. Disini kita menginput email = 
+46. Sekarang coba untuk login tapi email yang kita inputkan itu tidak terdaftar dalam database. Disini kita menginput email = 
     nadellafaktaria@gmail.co.id dan untuk katasandi = 12345. Disini kita menggunakan katasandi yang benar namun email yang kita inputkan tidak sesuai 
     yang ada didatabase, seperti contoh berikut ini :
 
     <img width="371" alt="53" src="https://user-images.githubusercontent.com/62317603/87201152-3ac02300-c328-11ea-9585-9b5900f147cb.PNG">
 
-47. Hasilnya akan memunculkan sebuah alert/peringatan bahwa Email salah atau Email tidak terdaftar. Seperti contoh berikut ini :
+47. Sehingga hasilnya akan memunculkan sebuah alert/peringatan bahwa Email salah atau Email tidak terdaftar. Seperti berikut :
 
     <img width="953" alt="54" src="https://user-images.githubusercontent.com/62317603/87201220-5aefe200-c328-11ea-8761-c61389d2fea5.PNG">
 
@@ -236,11 +234,12 @@ Langkah-langkah sebagai berikut :
 
 49. Kemudian tambahkan code { use CodeIgniter\Controller; use App\Models\M_user; } pada file M_user.php.
 
-50. Kemudian buat method regis yang berfungsi untuk menyimpan data inputan kedalam database. Codenya seperti berikut ini :
+50. Berikutnya buat method regis yang berfungsi untuk menyimpan data inputan kedalam database. Codenya seperti berikut ini :
 
     <img width="850" alt="47" src="https://user-images.githubusercontent.com/62317603/87201700-51b34500-c329-11ea-91d9-74fd8a1c3a8e.PNG">
 
-51. Kemudian tambahkan code { action="= base_url('User/regis')?>"} ,tujuannya agar method regis di Controllers berfungsi pada menu register.
+51. Setelah itu tambahkan code { action="= base_url('User/regis')?>"} ,tujuannya agar method regis di Controllers berfungsi pada menu register. sebagai 
+    berikut ;
 
     <img width="292" alt="48" src="https://user-images.githubusercontent.com/62317603/87201760-6e4f7d00-c329-11ea-94db-615a4f8a5852.PNG">
 
@@ -263,7 +262,7 @@ Langkah-langkah sebagai berikut :
 
     <img width="792" alt="56" src="https://user-images.githubusercontent.com/62317603/87202159-2b41d980-c32a-11ea-9976-cc9d22d09696.PNG">
 
-56. Setelah berhasil, buka kembali sqlyog. Kemudian masukkan query “SELECT * FROM 'user'” untuk menampilkan semua data yang ada ditabel user. Seperti 
+56. Setelah berhasil, buka kembali sqlyog. Lalu masukkan query “SELECT * FROM 'user'” untuk menampilkan semua data yang ada ditabel user. Seperti 
     dicontoh data Eli Sugigi yang melakukan registrasi sudah tersimpan didalam database kita. Seperti contoh berikut ini :
 
     <img width="954" alt="57" src="https://user-images.githubusercontent.com/62317603/87202272-69d79400-c32a-11ea-92f9-e5e9ead10c46.PNG">
