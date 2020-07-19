@@ -32,15 +32,15 @@
    
    ![12](https://user-images.githubusercontent.com/62317603/87876738-62884880-ca04-11ea-8526-18f99bde458d.PNG)
 
-6.  Tampilan jika ingin menambahkan user baru sebagai berikut ;
+6.  Jika ingin menambahkan user baru tampilannya sebagai berikut ;
 
     ![13](https://user-images.githubusercontent.com/62317603/87876743-687e2980-ca04-11ea-8618-826883aacd02.PNG)    
 
-7.  Tampilan Edit User sebagai berikut ;
+7.  Edit User tampilannya sebagai berikut ;
 
     ![14](https://user-images.githubusercontent.com/62317603/87876747-6e740a80-ca04-11ea-8200-4d44359bb03b.PNG)
 
-8.  Tampilan jika ingin menghapus data user sebagai berikut ;
+8.  Jika ingin menghapus data user tampilannya sebagai berikut ;
 
    ![15](https://user-images.githubusercontent.com/62317603/87876962-a4fe5500-ca05-11ea-82a4-569a24f62c7e.PNG)
 
