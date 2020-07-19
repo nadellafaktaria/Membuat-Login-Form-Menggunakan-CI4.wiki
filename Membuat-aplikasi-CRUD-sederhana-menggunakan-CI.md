@@ -42,7 +42,7 @@
 
 8.  Tampilan jika ingin menghapus data user sebagai berikut ;
 
-    [15](https://user-images.githubusercontent.com/62317603/87876752-7469eb80-ca04-11ea-8f10-2eb81355d2f8.PNG)
+   ![15](https://user-images.githubusercontent.com/62317603/87876962-a4fe5500-ca05-11ea-82a4-569a24f62c7e.PNG)
 
 
 9.  Agar saat kita klik login lalu bisa masuk ke dalam tampilan CRUD maka caranya Buka bagian view login.php lalu ketikkan 
